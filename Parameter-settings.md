@@ -25,14 +25,14 @@ Spectral distribution of quantum efficiency.\
 Wavelengths are set by W??.\
 Quantum efficiencies are set by V??.
 
-Ex.:
-"QE": {
- "title": "Spectral distribution of quantum efficiency (W?? in um; V?? QE value)",
- "W00": 0.9,
- "V00": 0.6,
- "W01": 1.4,
- "V01": 0.6,
- "W02": 1.6,
+Ex.:\
+"QE": {\
+ "title": "Spectral distribution of quantum efficiency (W?? in um; V?? QE value)",\
+ "W00": 0.9,\
+ "V00": 0.6,\
+ "W01": 1.4,\
+ "V01": 0.6,\
+ "W02": 1.6,\
  "V02": 0.6}
 
 ### interpix
