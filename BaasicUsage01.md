@@ -28,6 +28,19 @@ cp [JIS_HOME]/params/templates [WORKDIR]/[PARDIR] -rf
 * `wfe.json`: 波面誤差設定ファイル
 
 ## 計算諸設定 (`ctl.json`)
+ctl.json には計算に関する総合的なパラメータが記載されます。
+以下、その設定の仕方について記述します。
+
+### effect
+`effect` の項にはどういった効果を考慮する/しないという設定を記述します。
+
+* wfe<br>
+　`wfe` は波面誤差 (wavefront error; wfe) をどのように考慮するかを指定するパラメータです。`wfe` の `value` に `dummy`, `random`, `fringe37` のいずれかを記載して設定を行います。`dummy` を書くと波面誤差はないものとされます。`random` を書くとランダムな波面誤差を生成します。`fringe37` は光学計算で生成した波面誤差パラメータファイルを入力として波面誤差を考慮するものです。<br>
+　ここでは波面誤差を考慮しないものとして、`effect.wfe.value` は `dummy` としておきましょう。
+
+* psf<br>
+　`psf` は点像分布関数 (point spread function; psf) の計算方法を指定するパラメータです。`psf` の `value` には `gauss`, `real` のいずれかを記載して設定します。`gauss` は PSF をガウシアンとするもので、`real` は開口パターンや波面誤差を考慮して PSF を計算するものです。<br>
+　ここでは開口パターンを考慮するために `effect.psf.value` を `real` に設定しましょう。
 
 ## 検出器設定 (`det.json`)
 
