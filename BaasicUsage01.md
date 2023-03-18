@@ -42,6 +42,12 @@ ctl.json には計算に関する総合的なパラメータが記載されま�
 　`psf` は点像分布関数 (point spread function; psf) の計算方法を指定するパラメータです。`psf` の `value` には `gauss`, `real` のいずれかを記載して設定します。`gauss` は PSF をガウシアンとするもので、`real` は開口パターンや波面誤差を考慮して PSF を計算するものです。<br>
 　ここでは開口パターンを考慮するために `effect.psf.value` を `real` に設定しましょう。
 
+* ace<br>
+　`ace` は姿勢制御誤差 (attitude control error; ace) の計算方法を指定するパラメータです。`ace` の `value` には `none`, `gauss`, `real` のいずれかを記載します。`none` は姿勢制御誤差を考慮しないもの、`gauss` は姿勢制御誤差による PSF の変化を理想的な PSF とガウス関数の畳み込みで計算するもの、`real` は ACE の特性をパワースペクトルで規定て計算するものです。<br>
+　ここでは簡単のために `effect.ace.value` を `gauss` にしておきましょう。
+
+
+
 ## 検出器設定 (`det.json`)
 
 ## 天体情報設定 (`star_plate.csv`)
