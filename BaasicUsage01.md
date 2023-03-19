@@ -59,6 +59,9 @@ ctl.json には計算に関する総合的なパラメータが記載されま�
 
 　`GaussPSFfwhm` は先述の `effect.ace.value` で `"gauss"` を設定した場合に星像に影響するパラメータです。`effect.ace.value` を `"gauss"` に設定した場合、ace による星像への影響を psf とガウス関数の畳み込み積分で計算しますが、その際のガウス関数の半値全幅 (fwhm) を `GaussPSFfwhm.val` で設定します。ここではとりあえずデフォルトの値を使うことにしましょう。
 
+# 波面誤差制御パラメータ
+　`WFEcontrol` には波面誤差計算のためのパラメータが格納されます。
+
 ## 検出器設定 (`det.json`)
 
 ## 天体情報設定 (`star_plate.csv`)
