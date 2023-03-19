@@ -55,9 +55,9 @@ ctl.json には計算に関する総合的なパラメータが記載されま�
 　ここでは考慮しないことにして `effect.flat_intrapix.val` を `false` としておきましょう (引用符は不要です)。
 
 # 星像計算制御パラメータ
-次の `M`, `DellPix`, `fN`, `PixNum`, `dx`, `dy` は星像計算を制御するパラメータですが、今回はデフォルト値のままにしておきます。
+　次の `M`, `DellPix`, `fN`, `PixNum`, `dx`, `dy` は星像計算を制御するパラメータですが、今回はデフォルト値のままにしておきます。
 
-`GaussPSFfwhm` は先述の `effect.ace.value` で `"gauss"` を設定した場合に星像に影響するパラメータです。`effect.ace.value` を `"gauss"` に設定した場合、ace による星像への影響を psf とガウス関数の畳み込み積分で計算しますが、その際のガウス関数の半値全幅 (fwhm) を `GaussPSFfwhm.val` で設定します。ここではとりあえずデフォルトの値を使うことにしましょう。
+　`GaussPSFfwhm` は先述の `effect.ace.value` で `"gauss"` を設定した場合に星像に影響するパラメータです。`effect.ace.value` を `"gauss"` に設定した場合、ace による星像への影響を psf とガウス関数の畳み込み積分で計算しますが、その際のガウス関数の半値全幅 (fwhm) を `GaussPSFfwhm.val` で設定します。ここではとりあえずデフォルトの値を使うことにしましょう。
 
 ## 検出器設定 (`det.json`)
 
