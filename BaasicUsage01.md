@@ -50,7 +50,7 @@ ctl.json には計算に関する総合的なパラメータが記載されま�
 　`flat_interpix` はピクセル間フラットのばらつきを考慮するかどうか指定するパラメータです。考慮する場合はその `value` を `true` に、考慮しない場合は `false` とします。<br>
 　ここでは考慮することにして `effect.flat_interpix.value` を `true` としておきましょう。
 
-* flat_intrapix,br>
+* flat_intrapix<br>
 　`flat_intrapix` はピクセル内フラットの分布を考慮するかどうか指定するパラメータです。考慮する場合はその `value` を `true` に、考慮しない場合は `false` とします。<br>
 　ここでは考慮しないことにして `effect.flat_intrapix.value` を `false` としておきましょう。
 
