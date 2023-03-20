@@ -59,13 +59,13 @@ ctl.json には計算に関する総合的なパラメータが記載されま�
 ### 星像計算制御パラメータ群
 　次の `M`, `DellPix`, `fN`, `PixNum`, `dx`, `dy` は星像計算を制御するパラメータですが、今回はデフォルト値のままにしておきます。
 
-　`GaussPSFfwhm` は先述の `effect.ace.value` で `"gauss"` を設定した場合に星像に影響するパラメータです。`effect.ace.value` を `"gauss"` に設定した場合、ace による星像への影響を psf とガウス関数の畳み込み積分で計算しますが、その際のガウス関数の半値全幅 (fwhm) を `GaussPSFfwhm.val` で設定します。ここではとりあえずデフォルトの値を使うことにしましょう。
+　`GaussPSFfwhm` は先述の `effect.psf.value` で `"gauss"` を設定した場合に、ガウス関数型の星像の半値全幅 (fwhm) を設定するものです。今回は `effect.psf.value` は `real` を用いますのでこれもそのままにしておいて問題ありません。
 
 ### WFEcontrol
 　`WFEcontrol` には波面誤差計算のためのパラメータが格納されます。今回は先述の通り `effect.wfe.val` を `"dummy"` として波面誤差を考慮しませんので、何も変更する必要はありません。
 
 ### ACEcontrol
-　`ACEcontrol` にはリアルな ace の計算を行うための制御パラメータが格納されます (`effect.ace.val` を `"real"` とする場合のみ使います)。今回は `effect.ace.val` を `"gauss"` にしますので何も変更する必要はありません。
+　`ACEcontrol` にはリアルな ace の計算を行うための制御パラメータが格納されます。多くは `effect.ace.val` を `"real"` とした時に用いるパラメータですが、`effect.ace.val` を `"gauss"` にした場合も `acex_std`, `acey_std` はその設定値を利用します。`acex_std`, `acey_std` はそれぞれ ace の x, y 方向の標準偏差を規定します (単位: arcsec)。今回値を変更する必要はありませんが、必要に応じて変更しても構いません。
 
 ### その他のパラメータ
 　今回はこれらも変更する必要はありませんが、いかに説明を記述しますので参考になさってください (必要に応じて変えても構いません)。
